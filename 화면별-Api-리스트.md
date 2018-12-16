@@ -11,7 +11,7 @@
   - 완료 GET /v1/api/stores/{storeId}
   - 완료 GET /v1/api/stores/{storeId}/categories
   - 완료 GET /v1/api/stores/{storeId}/menus
-  - 준비 GET /v1/api/stores/{storeId}/seats/{seatId}/orders/{orderId}
+  - 준비 GET /v1/api/stores/{storeId}/orders/{orderId}
 
 4. A8_주문확인
-  - 준비 GET /v1/api/stores/{storeId}/seats/{seatId}orders/{orderId}
+  - 준비 GET /v1/api/stores/{storeId}/orders/{orderId}
